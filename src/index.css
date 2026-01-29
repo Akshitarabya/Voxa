@@ -1,0 +1,78 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f5f7fb;
+  margin: 0;
+}
+
+.app {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.card {
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+.speech-box {
+  background: #fff7cc; /* soft yellow */
+  border-color: #f2d675;
+}
+
+.translation-box {
+  background: #ffe6ef; /* baby pink */
+  border-color: #f3b6c8;
+}
+
+.card-title {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.mic-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+
+  background-color: #000;   /* 🔴 BLACK BAR */
+  color: #fff;
+
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+
+.output {
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  min-height: 80px;
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  background: linear-gradient(
+    90deg,
+    #4f46e5,  /* indigo */
+    #ec4899,  /* pink */
+    #f59e0b   /* amber */
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 14px;
+}
+
+
